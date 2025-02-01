@@ -1,0 +1,16 @@
+[package]
+name = "werk-util"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+ahash.workspace = true
+hashbrown = "0.15.2"
+parking_lot.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true
